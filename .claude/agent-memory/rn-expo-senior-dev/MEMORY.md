@@ -1,0 +1,1 @@
+- [Arquitetura do projeto Frete Facil App](project_architecture.md) — estrutura de pastas SOLID consolidada, padrões de serviços, hooks e components

@@ -1,0 +1,1 @@
+export { useFontsLoader } from "./useFontsLoader";
